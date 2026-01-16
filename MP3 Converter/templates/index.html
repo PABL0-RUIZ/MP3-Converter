@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube a MP3 - Premium Downloader</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fa-brands fa-youtube"></i> <span>MP3 Converter</span>
+            </div>
+            <p class="subtitle">Descarga audio de alta calidad al instante</p>
+        </header>
+
+        <main class="card">
+            <div class="input-group">
+                <input type="text" id="urlInput" placeholder="Pega el enlace de YouTube aquí..." autocomplete="off">
+                <button id="pasteBtn" title="Pegar del portapapeles"><i class="fa-regular fa-clipboard"></i></button>
+            </div>
+
+            <button id="downloadBtn" class="cta-button">
+                <span class="btn-text">Convertir y Descargar</span>
+                <span class="btn-loader hidden"><i class="fa-solid fa-circle-notch fa-spin"></i> Procesando...</span>
+            </button>
+
+            <div id="statusMessage" class="status-message hidden"></div>
+
+            <!-- Botón de descarga visible -->
+            <div id="downloadArea" class="download-area hidden">
+                <a id="downloadLink" class="download-link" download>
+                    <i class="fa-solid fa-download"></i> Descargar MP3
+                </a>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Designed by <strong>Antigravity</strong> & <strong>pavlo.981</strong></p>
+            <div class="social-links">
+                <a href="https://github.com/PABL0-RUIZ" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.instagram.com/pavlo.981/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>
